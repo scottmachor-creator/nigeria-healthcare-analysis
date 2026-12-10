@@ -1,0 +1,9 @@
+No,Table,Problem,How handled
+1,patients,State written 28 ways (14 real states),Fixed in patients_clean
+2,patients,Gender written 2 ways and 56 empty,Fixed; empty shown as Unknown
+3,patients,161 phone numbers missing,Noted only; not used in analysis
+4,patients,45 patients registered twice,Removed in patients_clean (all had 0 visits)
+5,visits,18 discharge dates before admission,Kept; excluded from length of stay
+6,payments,34 payments with no amount,Kept; revenue slightly understated
+7,payments,25 payments recorded twice,Removed in payments_clean
+8,doctors,Kaduna doctor hire dates wrong,Noted for HR; not used in analysis
